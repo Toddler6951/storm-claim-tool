@@ -112,9 +112,9 @@
     "states_count": 55
   },
   "2012": {
-    "creation": "20260323",
-    "fetched_at": "2026-04-28T19:15:28.612368Z",
-    "filename": "StormEvents_details-ftp_v1.0_d2012_c20260323.csv.gz",
+    "creation": "20261026",
+    "fetched_at": "2026-11-01T12:34:10.796668Z",
+    "filename": "StormEvents_details-ftp_v1.0_d2012_c20261026.csv.gz",
     "row_total": 62370,
     "states_count": 55
   },
@@ -210,10 +210,10 @@
     "states_count": 55
   },
   "2026": {
-    "creation": "20260918",
-    "fetched_at": "2026-10-01T12:18:49.392912Z",
-    "filename": "StormEvents_details-ftp_v1.0_d2026_c20260918.csv.gz",
-    "row_total": 37718,
-    "states_count": 54
+    "creation": "20261026",
+    "fetched_at": "2026-11-01T12:34:12.685265Z",
+    "filename": "StormEvents_details-ftp_v1.0_d2026_c20261026.csv.gz",
+    "row_total": 48337,
+    "states_count": 55
   }
 }
